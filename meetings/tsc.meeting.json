@@ -16,11 +16,11 @@
     "observer": "https://www.youtube.com/c/nodejs+foundation/live",
     "sessions": [
       {
-        "time": "13:00",
+        "time": "17:00",
         "participant": "https://zoom-lfx.platform.linuxfoundation.org/meeting/94552847907?password=fbbea37b-f6f4-4dce-bf27-10d3251f0a9c"
       },
       {
-        "time": "17:00",
+        "time": "14:00",
         "participant": "https://zoom-lfx.platform.linuxfoundation.org/meeting/96540765177?password=6f3632c7-f3a6-432b-8a27-99c95caffeaa"
       }
     ]
@@ -31,7 +31,7 @@
     "Benjamin Gruenbaum @benjamingr (voting member)",
     "Ruben Bridgewater @BridgeAR (voting member)",
     "Gireesh Punathil @gireeshpunathil (voting member)",
-    "James Snell @jasnell (voting member)",
+    "James M Snell @jasnell (voting member)",
     "Joyee Cheung @joyeecheung (voting member)",
     "Chengzhong Wu @legendecas (voting member)",
     "Marco Ippolito @marco-ippolito (voting member)",
@@ -43,13 +43,14 @@
     "Robert Nagy @ronag (voting member)",
     "Ruy Adorno @ruyadorno (voting member)",
     "Paolo Insogna @ShogunPanda (voting member)",
+    "Stewart X Addison @sxa (voting member)",
     "Tobias Nießen @tniessen (voting member)",
     "Beth Griggs @BethGriggs (regular member)",
     "Ben Noordhuis @bnoordhuis (regular member)",
     "Colin Ihrig @cjihrig (regular member)",
+    "Shelley Vohr @codebytere (regular member)",
     "Geoffrey Booth @GeoffreyBooth (regular member)",
     "Moshe Atlow @MoLow (regular member)",
-    "Shelley Vohr @codebytere (regular member)",
     "Rich Trott @Trott (regular member)",
     "Joe Sepi @joesepi (Guest - Node.js CPC rep)"
   ],
